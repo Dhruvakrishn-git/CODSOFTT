@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Landing Page | Dhruvanandan V</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">DHRUVANANDAN V</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content fade-in">
+            <h1>Welcome to My Creative Space 🌟</h1>
+            <p>Building interactive, colorful, and modern websites with clean code & creativity.</p>
+            <a href="#features" class="btn">Explore More</a>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features fade-in">
+        <h2>✨ Unique Features</h2>
+        <div class="feature-grid">
+            <div class="card glass">
+                <h3>⚡ Fast & Responsive</h3>
+                <p>Optimized layouts that adapt perfectly across all devices and screen sizes.</p>
+            </div>
+            <div class="card glass">
+                <h3>🎨 Beautiful UI</h3>
+                <p>Eye-catching color schemes, soft shadows, and creative typography.</p>
+            </div>
+            <div class="card glass">
+                <h3>🌐 Modern Animations</h3>
+                <p>CSS transitions and smooth effects that enhance user experience.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about fade-in">
+        <h2>👋 About Me</h2>
+        <p>Hey there! I’m <strong>Dhruvanandan V</strong> — a passionate web developer who loves to blend logic with creativity. This landing page showcases my design vision and coding enthusiasm using HTML, CSS, and animation effects.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact fade-in">
+        <h2>📬 Contact Me</h2>
+        <p>Let's connect and create something amazing together!</p>
+        <p>Email: <a href="mailto:dhruvanandanv@gmail.com">dhruvanandanv@gmail.com</a></p>
+        <p>Phone: +91 8088321102</p>
+        <div class="social-links">
+            <a href="https://github.com/Dhruvakrishn-git" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/dhruvanandan-v-693a41350" target="_blank">LinkedIn</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="fade-in">
+        <p>© 2025 DHRUVANANDAN V | Crafted with ❤️ using HTML & CSS</p>
+    </footer>
+
+    <script>
+        // Scroll fade-in effect
+        const fadeEls = document.querySelectorAll('.fade-in');
+        window.addEventListener('scroll', () => {
+            fadeEls.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    el.classList.add('visible');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
