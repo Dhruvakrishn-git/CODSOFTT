@@ -1,0 +1,80 @@
+/* Basic page setup */
+body {
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #dfe9f3, #ffffff);
+  margin: 0;
+}
+
+/* Calculator box */
+.calculator {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 300px;
+  text-align: center;
+  padding: 25px 20px;
+  transition: 0.3s;
+}
+
+.calculator:hover {
+  transform: scale(1.03);
+}
+
+/* Title */
+.calculator h2 {
+  color: #2f4db4;
+  margin-bottom: 15px;
+}
+
+/* Display */
+#display {
+  width: 100%;
+  height: 50px;
+  font-size: 1.4rem;
+  text-align: right;
+  border: none;
+  background: #f1f4f9;
+  border-radius: 8px;
+  padding-right: 10px;
+  margin-bottom: 20px;
+}
+
+/* Buttons layout */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Button style */
+button {
+  height: 50px;
+  border: none;
+  border-radius: 8px;
+  background: #e0e7ff;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2f4db4;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #2f4db4;
+  color: #fff;
+}
+
+/* Special equal button */
+.equal {
+  grid-column: span 2;
+  background: #2f4db4;
+  color: white;
+}
+
+.equal:hover {
+  background: #1c307a;
+}
